@@ -49,18 +49,18 @@ $ pip2 install lolcat
 $ pip2 install mechanize
 $ pip2 install requests bs4
 $ apt install git
-$ git clone https://github.com/forkanbin14/fcpro git
+$ git clone https://github.com/forkanbin14/mrerrorpro.git
 ```
 #### RUN SCRIPT
 ```python
-$ cd fcpro
-$ python2 fcpro.py
+$ cd mrerrorpro
+$ python2 mrerrorpro.py
 ```
 
 #### [~] SINGLE COMMAND
 
 ```python
-apt update -y ; apt upgrade -y ; apt install python2 -y ; pip2 install requests ; pip2 install mechanize ; pip2 install lolcat ; pip2 install bs4 ; apt install git -y ; git clone https://github.com/forkanbin14/fcpro ; cd fcpro ; python2 fcpro.py
+apt update -y ; apt upgrade -y ; apt install python2 -y ; pip2 install requests ; pip2 install mechanize ; pip2 install lolcat ; pip2 install bs4 ; apt install git -y ; git clone https://github.com/forkanbin14/mrerrorpro ; cd mrerrorpro ; python2 mrerrorpro.py
 ```
 <b>DOWNLOAD ACCESS TOKEN APK</b><br>
  <a href="https://play.google.com/store/apps/details?id=com.proit.thaison.getaccesstokenfacebook">  DOWNLOAD</a>
