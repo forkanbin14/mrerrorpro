@@ -5,7 +5,7 @@
   
    ## * MY SOCIAL MEDIA : <br>
 <a href="https://Instagram.com/fkvau" target="_blank"><img width="1200" height="1200" alt="2afa1c75-0f02-4bc5-9aa7-b05419cc2e86" src="https://github.com/user-attachments/assets/bba8758d-dfb8-4cae-bd71-ad46cefe68ed" />
- alt="alt text" width="25" height="25"></a> 
+ </a> 
 <a href="https://t.me/mrerror69"><img src="https://github.com/Azim-vau/Azim-vau/blob/main/IMAGE/telegram.png" alt="alt text" width="25" height="25"></a>
 <a href="https://www.facebook.com/azimmahmudofficial" target="_blank"><img src="https://github.com/Azim-vau/Azim-vau/blob/main/IMAGE/facebook.png" alt="alt text" width="25" height="25"></a> <a href="https://youtube.com/MrError69"><img src="https://github.com/Azim-vau/Azim-vau/blob/main/IMAGE/youtube.png" alt="alt text" width="25" height="25"></a> 
 &nbsp;&nbsp;     &nbsp;&nbsp;    &nbsp;&nbsp;   &nbsp;&nbsp;   &nbsp;&nbsp;
